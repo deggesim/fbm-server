@@ -1,7 +1,7 @@
-import * as Koa from "koa";
-import * as bodyParser from "koa-bodyparser";
-import * as logger from "koa-logger";
-import * as Router from "koa-router";
+import Koa from "koa";
+import bodyParser from "koa-bodyparser";
+import logger from "koa-logger";
+import Router from "koa-router";
 import "./db/mongoose";
 import competitionRouter from "./routers/competition";
 import fantasyRosterRouter from "./routers/fantasy-roster";

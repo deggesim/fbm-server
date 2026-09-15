@@ -1,5 +1,5 @@
-import * as bcrypt from "bcrypt";
-import * as jwt from "jsonwebtoken";
+import bcrypt from "bcrypt";
+import jwt from "jsonwebtoken";
 import { ObjectId } from "mongodb";
 import { Document, model, Model, Schema } from "mongoose";
 import validator from "validator";

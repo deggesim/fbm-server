@@ -1,6 +1,6 @@
 import { ObjectId } from "mongodb";
 import { AggregatePaginateModel, Model, model, Schema } from "mongoose";
-import * as mongoosePaginate from "mongoose-paginate-v2";
+import mongoosePaginate from "mongoose-paginate-v2";
 import { IFantasyRoster } from "./fantasy-roster";
 import { ITenant } from "./league";
 import { IPlayer } from "./player";
@@ -60,7 +60,7 @@ const schema = new Schema<IRoster>(
     timestamps: true,
     toObject: { virtuals: true },
     toJSON: { virtuals: true },
-  }
+  },
 );
 
 schema.plugin(mongoosePaginate);
@@ -68,5 +68,5 @@ schema.plugin(mongooseAggregatePaginate);
 
 export const Roster = model<IRoster, AggregatePaginateModel<IRoster>>(
   "Roster",
-  schema
+  schema,
 );

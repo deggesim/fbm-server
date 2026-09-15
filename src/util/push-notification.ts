@@ -1,4 +1,4 @@
-import * as webpush from "web-push";
+import webpush from "web-push";
 import { IFantasyRoster } from "../schemas/fantasy-roster";
 import { FantasyTeam, IFantasyTeam } from "../schemas/fantasy-team";
 import { Fixture, IFixture } from "../schemas/fixture";

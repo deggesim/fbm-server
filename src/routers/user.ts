@@ -1,4 +1,4 @@
-import * as Router from "koa-router";
+import Router from "koa-router";
 import { IUser, User } from "../schemas/user";
 import { auth, parseToken, superAdmin } from "../util/auth";
 import { entityNotFound } from "../util/functions";

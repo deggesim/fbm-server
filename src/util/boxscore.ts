@@ -1,4 +1,4 @@
-import * as fetch from "node-fetch";
+import fetch from "node-fetch";
 import { IPerformance } from "../schemas/performance";
 import { IPlayer } from "../schemas/player";
 

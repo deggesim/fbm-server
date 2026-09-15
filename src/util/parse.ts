@@ -1,4 +1,4 @@
-import * as parse from "csv-parse/lib/sync";
+import {parse} from "csv-parse/sync";
 
 export const parseCsv = (dataString: string, columns: string[]): any[] => {
   const matches = dataString.match(/^data:([A-Za-z-+\/]+);base64,(.+)$/);

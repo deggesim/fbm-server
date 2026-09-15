@@ -1,4 +1,4 @@
-import * as mongoose from "mongoose";
+import mongoose from "mongoose";
 
 const URI = String(process.env.MONGODB_URI);
 mongoose.set("strictQuery", true);

@@ -1,5 +1,5 @@
-import * as Koa from "koa";
-import * as Router from "koa-router";
+import Koa from "koa";
+import Router from "koa-router";
 import { isNil } from "lodash";
 import { FantasyTeam, IFantasyTeam } from "../schemas/fantasy-team";
 import { ILeague } from "../schemas/league";

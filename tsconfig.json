@@ -10,6 +10,7 @@
       "esnext.asynciterable"
     ], /* Specify library files to be included in the compilation:  */
     "sourceRoot": "./src/", /* Specify the location where debugger should locate TypeScript files instead of source locations. */
+    "rootDir": "./src/", /* Specify the root directory of input files. */
     "outDir": "./dist/", /* Redirect output structure to the directory. */
     "removeComments": true, /* Do not emit comments to output. */
     "strict": true, /* Enable all strict type-checking options. */
@@ -20,7 +21,9 @@
       "./node_modules/@types"
     ], /* List of folders to include type definitions from. */
     "experimentalDecorators": true, /* Enables experimental support for ES7 decorators. */
-    "emitDecoratorMetadata": true /* Enables experimental support for emitting type metadata for decorators. */
+    "emitDecoratorMetadata": true, /* Enables experimental support for emitting type metadata for decorators. */
+    /* Module Resolution Options */
+    "esModuleInterop": true /* Enables emit interoperability between CommonJS and ES Modules via creation of namespace objects for all imports. */
   },
   "exclude": [
     "node_modules",

@@ -13,8 +13,8 @@
   },
   "homepage": "https://github.com/deggesim/fbm-server#readme",
   "engines": {
-    "node": "20.x",
-    "npm": "10.x"
+    "node": "26.x",
+    "npm": "11.x"
   },
   "main": "index.js",
   "scripts": {
@@ -32,7 +32,7 @@
     "@koa/multer": "^2.0.2",
     "bcrypt": "^5.1.1",
     "bcryptjs": "^2.4.3",
-    "csv-parse": "^4.16.3",
+    "csv-parse": "^7.0.2",
     "jsonwebtoken": "^8.5.1",
     "koa": "^2.15.0",
     "koa-bodyparser": "^4.4.1",
@@ -52,7 +52,6 @@
   "devDependencies": {
     "@types/bcrypt": "^5.0.2",
     "@types/bcryptjs": "^2.4.6",
-    "@types/csv-parse": "^1.2.2",
     "@types/jsdom": "^16.2.15",
     "@types/jsonwebtoken": "^8.5.9",
     "@types/koa": "^2.14.0",

@@ -1,5 +1,5 @@
-import * as Koa from "koa";
-import * as Router from "koa-router";
+import Koa from "koa";
+import Router from "koa-router";
 import { ObjectId } from "mongodb";
 import { Fixture, IFixture } from "../schemas/fixture";
 import { ILeague } from "../schemas/league";

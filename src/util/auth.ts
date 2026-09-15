@@ -1,6 +1,6 @@
-import * as Koa from "koa";
-import * as jwt from "koa-jwt";
-import * as Router from "koa-router";
+import Koa from "koa";
+import jwt from "koa-jwt";
+import Router from "koa-router";
 import { IUser, User } from "../schemas/user";
 
 export const auth = () => {

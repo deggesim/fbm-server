@@ -1,5 +1,5 @@
-import * as Koa from "koa";
-import * as Router from "koa-router";
+import Koa from "koa";
+import Router from "koa-router";
 import { History, IHistory } from "../schemas/history";
 import { auth, parseToken } from "../util/auth";
 import { tenant } from "../util/tenant";

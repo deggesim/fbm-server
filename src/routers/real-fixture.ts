@@ -1,5 +1,5 @@
-import * as Koa from "koa";
-import * as Router from "koa-router";
+import Koa from "koa";
+import Router from "koa-router";
 import { ILeague, League } from "../schemas/league";
 import { IRealFixture, RealFixture } from "../schemas/real-fixture";
 import { admin, auth, parseToken } from "../util/auth";

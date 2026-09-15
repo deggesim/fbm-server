@@ -1,5 +1,5 @@
 import Router = require("koa-router");
-import * as Koa from "koa";
+import Koa from "koa";
 import { auth, parseToken } from "../util/auth";
 import { PlayerStatistic, statistics } from "../util/statistics";
 import { tenant } from "../util/tenant";

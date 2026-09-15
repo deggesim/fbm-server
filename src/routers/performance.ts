@@ -1,5 +1,5 @@
-import * as Koa from "koa";
-import * as Router from "koa-router";
+import Koa from "koa";
+import Router from "koa-router";
 import { FantasyRoster, IFantasyRoster } from "../schemas/fantasy-roster";
 import { IPerformance, Performance } from "../schemas/performance";
 import { IRoster, Roster } from "../schemas/roster";

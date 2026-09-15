@@ -1,5 +1,5 @@
-import * as Koa from "koa";
-import * as Router from "koa-router";
+import Koa from "koa";
+import Router from "koa-router";
 import { ILeague } from "../schemas/league";
 import { IPlayer, Player } from "../schemas/player";
 import { admin, auth, parseToken } from "../util/auth";
