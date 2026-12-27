@@ -112,7 +112,9 @@ matchRouter.post(
       previousPerformances = await Performance.find({
         realFixture: previousRealFixture,
         league: ctx.get("league"),
-      }).exec();
+      })
+        .populate("realFixture")
+        .exec();
     }
     const resultWithGrade =
       league.parameters.find((param) => param.parameter === "RESULT_WITH_GRADE")
@@ -128,10 +130,10 @@ matchRouter.post(
       (param) => param.parameter === "RESULT_DIVISOR"
     )?.value as number;
 
-    match.homeFactor = +ctx.query.homeFactor;
-    if (match.homeFactor == null) {
-      match.homeFactor = round.homeFactor != null ? round.homeFactor : 0;
-    }
+    match.homeFactor =
+      ctx.query.homeFactor != null
+        ? +ctx.query.homeFactor
+        : round.homeFactor ?? 0;
     await computeResult({
       match,
       homeLineup,

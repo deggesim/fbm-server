@@ -565,16 +565,19 @@ const grade = (
             // esiste una giornata precedente => cerchiamo la performance del giocatore nella giornata precedente
             const prevPerf = previousPerformances.find((perf: IPerformance) =>
               (perf.player as IPlayer).equals(playerId)
-            ) as IPerformance;
-            const realFixturePP = prevPerf.realFixture as IRealFixture;
+            );
+            // prevPerf non esiste se il giocatore è stato inserito a stagione in corso => come non a referto
+            const realFixturePP = prevPerf?.realFixture as
+              | IRealFixture
+              | undefined;
             // elenco squadre che hanno riposato la giornata precedente.
             const teamsWithNoGamePP =
-              realFixturePP.teamsWithNoGame as ObjectId[];
+              realFixturePP?.teamsWithNoGame as ObjectId[];
             // controllo per vedere se il giocatore fa parte di una squadra che non ha giocato il turno precedente
             const playerTeamHasNoGamePP =
               teamsWithNoGamePP?.find((team) => team.equals(playerTeamId)) !=
               null;
-            if (prevPerf.minutes != null || playerTeamHasNoGamePP) {
+            if (prevPerf?.minutes != null || playerTeamHasNoGamePP) {
               // il giocatore è andato a referto la giornata precedente
               // oppure fa parte di una squadra che ha riposato il turno precedente => voto extra
               if (!isEmpty(extraPlayers)) {
